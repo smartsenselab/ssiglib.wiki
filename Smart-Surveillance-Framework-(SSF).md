@@ -1,5 +1,3 @@
-# Smart Surveillance Framework (SSF)
-
 SSF is released under a BSD license and hence it’s free for both academic and commercial use. It is a C/C++ library built using the OpenCV and the C++ Standard Template Library to provide a set of functionalities to aid researchers not only on the development of surveillance systems but also on the creation of novel solutions for problems related to video surveillance.
 
 ## Users
