@@ -15,7 +15,7 @@ All contributions should be submitted via the pull requests workflow, described 
 7. Run tests.
 8. When you are done, push your branch to your GitHub fork; then create a pull request from your branch to the base branch (see [this guide](https://help.github.com/articles/using-pull-requests) for details).
 
-## 
+***
 
 #### References:
 
