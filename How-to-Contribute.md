@@ -14,3 +14,10 @@ All contributions should be submitted via the pull requests workflow, described 
 6. Modify/add the code following our [Coding Style Guide](https://github.com/ssig/ssf/wiki/coding_style_guide).
 7. Run tests.
 8. When you are done, push your branch to your GitHub fork; then create a pull request from your branch to the base branch (see [this guide](https://help.github.com/articles/using-pull-requests) for details).
+
+
+
+#### References:
+
+* http://code.opencv.org/projects/opencv/wiki/How_to_contribute
+* http://nvie.com/posts/a-successful-git-branching-model/
