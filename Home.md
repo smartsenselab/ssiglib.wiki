@@ -13,3 +13,6 @@ The main benefits provided by the use of the SSF are the following:
 * A framework to allow fast development of new video analysis techniques once one can focus only on his/her specific task;
 * Creation of a high level semantic representation of the scene using data extracted by low level modules to allow activity recognition;
 * A testbed to allow further development on activity understanding since one can focus directly on that using real data, instead of annotated data that may prevent the method from working on real environments.
+
+## How to contribute
+
