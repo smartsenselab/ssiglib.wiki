@@ -10,9 +10,9 @@ The new and redesigned version of SSF is under development. If you are intereste
 
 Any help is welcome :D
 
-* [How to contribute](https://github.com/ssig/ssf/wiki/how-to-contribute)
-* [How to build SSF](https://github.com/ssig/ssf/wiki/how-to-build-ssf)
-* [Coding Style Guide](https://github.com/ssig/ssf/wiki/coding-style-guide)
+* [How to contribute](how-to-contribute)
+* [How to build SSF](how-to-build-ssf)
+* [Coding Style Guide](coding-style-guide)
 
 ## More About SSF
 
