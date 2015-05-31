@@ -6,7 +6,7 @@ All contributions should be submitted via the pull requests workflow, described 
 1. Install the git.
     * Git [install guide](https://confluence.atlassian.com/display/BITBUCKET/Set+up+Git) for windows, linux and mac.
     * For windows we recommended the use of the [Git Extensions](https://github.com/gitextensions/gitextensions) tool.
-    * [Try Git course](https://www.codeschool.com/courses/try-git) - Learn git in 15 minutes.
+    * [Try Git course](https://try.github.io/levels/1/challenges/1) - Learn git in 15 minutes.
 2. Register a GitHub account.
 3. Create your fork of [SSF Repository](https://github.com/ssig/ssf/) (see [this guide](https://help.github.com/articles/fork-a-repo) for details).
 4. Clone your fork to your computer.
