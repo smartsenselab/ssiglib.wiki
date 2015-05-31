@@ -11,8 +11,9 @@ The new and redesigned version of SSF is under development. If you are intereste
 Any help is welcome :D
 
 * [How to contribute](how-to-contribute)
-* [How to build SSF](how-to-build-ssf)
+* [How to Build SSF](how-to-build-ssf)
 * [Coding Style Guide](coding-style-guide)
+* [How to Build SSF Documentation](how-to-build-ssf-documentation)
 
 ## More About SSF
 
