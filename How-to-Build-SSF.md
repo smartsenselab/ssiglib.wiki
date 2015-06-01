@@ -20,3 +20,16 @@ The following code libraries are required for the compilation and usage of the S
 * Boost libraries 1.47 or higher;
 
 * OpenCV libraries 2.4 or higher;
+
+## Building on Windows
+
+This section explains how to build SSF on Windows. The basic procedure and requirements are similar for all supported operating systems, so you can use this as a general guideline.
+
+1. Run CMake-GUI.
+2. In the **Where is the source code** field, specify the directory where you checked out the source code.
+3. In the **Where to build the binaries** field, specify a directory you will want your project files and binaries to be generated.
+4. Hit Configure: The options table will look similar to the following figure:
+
+<p align="middle"><img src="http://s16.postimg.org/6t7jwcz05/cmake_ssf.png" width="500"/></p><p align="middle">
+
+## Building on Linux
