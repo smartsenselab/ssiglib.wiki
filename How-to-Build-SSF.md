@@ -25,6 +25,8 @@ The following code libraries are required for the compilation and usage of the S
 
 This section explains how to build SSF on Windows. The basic procedure and requirements are similar for all supported operating systems, so you can use this as a general guideline.
 
+> Make sure that the windows dependencies are already installed.
+
 1. Run CMake-GUI.
 2. In the **Where is the source code** field, specify the directory where you checked out the source code.
 3. In the **Where to build the binaries** field, specify a directory you will want your project files to be generated. To separate source code files from build files, **create a separate build directory**. For example, you can have something like this:
@@ -36,5 +38,6 @@ This section explains how to build SSF on Windows. The basic procedure and requi
 5. Enable and disable desired options. For a guide on options go to the bottom of this page.
 6. **Important!** hit **configure** again, **even if you didn't change anything**. You may have to repeat this process multiple times if you changed options and new options appear.
 7. Once you are done configuring all build options, hit **Generate**. If the process ends without errors, you will have Visual Studio solution files under your build directory.
+8. You should now be able to open the generated Visual Studio solution and build everything.
 
-## Building on Linux
+## Building on Mac / Linux
