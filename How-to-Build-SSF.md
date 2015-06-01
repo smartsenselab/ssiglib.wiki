@@ -23,9 +23,9 @@ The following code libraries are required for the compilation and usage of the S
 
 ## Building on Windows
 
-This section explains how to build SSF on Windows. The basic procedure and requirements are similar for all supported operating systems, so you can use this as a general guideline.
+This section explains how to build SSF on Windows. The basic procedure and requirements are similar for all supported windows versions, so you can use this as a general guideline.
 
-> Make sure that the windows dependencies are already installed.
+> Make sure that the windows dependencies are already installed. Instructions for how to download and setup de windows dependencies, [please visit this page](setup-windows-requirements).
 
 1. Clone the repository from you fork (View [this page](how-to-contribute) for more details).
 1. Run CMake-GUI.
@@ -42,3 +42,36 @@ This section explains how to build SSF on Windows. The basic procedure and requi
 1. You should now be able to open the generated Visual Studio solution and build everything.
 
 ## Building on Mac / Linux
+
+This section explains how to build SSF on Linux or MAC. The basic procedure and requirements are similar for all supported operating systems based on UNIX (Linux and MAC), so you can use this as a general guideline.
+
+> Make sure that the linux dependencies are already installed. Instructions for how to download and setup the linux dependencies, [please visit this page](setup-linux-requirements).
+
+1. Create a new directory for work: `mkdir work`
+2. Change to work directory: `cd work`
+3. Download the work source code:
+4. Clone the repository from you fork (View [this page](how-to-contribute) for more details).
+5. Create a build directory: `mkdir build`
+6. Change to build directory: `cd build`
+7. Run Cake using one of the following commands:
+    * `cmake -i ../source` - interactive shell version of cmake
+    * `ccmake ../source`- a curses based version of cmake
+    * `cmake-gui` - a gui version similar to the windows one
+8. Follow the same steps as the one in windows to generate a makefile
+9. Run `make`
+10. If the build succeeds, get in the `build/bin` directory and you should find your libraries and compiled demo applications.
+
+## CMake options
+
+This section is a quick guide to some build options offered in cmake.
+
+* **`BUILD_SHARED_LIBS`**: Build SSF as a shared library.
+* **`BUILD_DOCS`**: Build SSF documentation (Please check [this page for more details](how-to-build-ssf-documentation)).
+* **`BUILD_TESTS`**: Build SSF unit tests.
+
+***
+
+#### References:
+
+* https://github.com/uic-evl/omegalib/wiki/Building
+* http://docs.opencv.org/doc/tutorials/introduction/linux_install/linux_install.html#linux-installation
