@@ -27,17 +27,18 @@ This section explains how to build SSF on Windows. The basic procedure and requi
 
 > Make sure that the windows dependencies are already installed.
 
+1. Clone the repository from you fork (View [this page](how-to-contribute) for more details).
 1. Run CMake-GUI.
-2. In the **Where is the source code** field, specify the directory where you checked out the source code.
-3. In the **Where to build the binaries** field, specify a directory you will want your project files to be generated. To separate source code files from build files, **create a separate build directory**. For example, you can have something like this:
+1. In the **Where is the source code** field, specify the directory where you checked out the source code.
+1. In the **Where to build the binaries** field, specify a directory you will want your project files to be generated. To separate source code files from build files, **create a separate build directory**. For example, you can have something like this:
     * `D:\work`: your work root folder;
     * `D:\work\ssf`: the source code directory, cloned from https://github.com/ssig/ssf.git;
     * `D:\work\ssf`: the build and binaries directory;
-4. Hit Configure: The options table will look similar to the following figure:
+1. Hit Configure: The options table will look similar to the following figure:
 <p align="middle"><img src="http://s16.postimg.org/6t7jwcz05/cmake_ssf.png" width="500"/></p><p align="middle">
-5. Enable and disable desired options. For a guide on options go to the bottom of this page.
-6. **Important!** hit **configure** again, **even if you didn't change anything**. You may have to repeat this process multiple times if you changed options and new options appear.
-7. Once you are done configuring all build options, hit **Generate**. If the process ends without errors, you will have Visual Studio solution files under your build directory.
-8. You should now be able to open the generated Visual Studio solution and build everything.
+1. Enable and disable desired options. For a guide on options go to the bottom of this page.
+1. **Important!** hit **configure** again, **even if you didn't change anything**. You may have to repeat this process multiple times if you changed options and new options appear.
+1. Once you are done configuring all build options, hit **Generate**. If the process ends without errors, you will have Visual Studio solution files under your build directory.
+1. You should now be able to open the generated Visual Studio solution and build everything.
 
 ## Building on Mac / Linux
