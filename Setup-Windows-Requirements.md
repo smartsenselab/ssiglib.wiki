@@ -29,7 +29,7 @@ setx -m setx -m OPENCV_DIR C:\local\opencv\build\x64\vc12
 
 #### Edit System Path
 
-Now you need to add the bin folders path to the systems path. This is cause you will use the Boost and OpenCV library in the form of _“Dynamic-link libraries”_ (also known as DLL). Inside these are stored all the algorithms and information the libraries contains. The operating system will load them only on demand, during runtime. However, to do this he needs to know where they are. The systems PATH contains a list of folders where DLL's can be found. Add the libraries path to this and the OS will know where to look if he ever needs the Boost and OpenCV binaries. Otherwise, you will need to copy the used DLL's right beside the applications executable file (exe) for the OS to find it, which is highly unpleasant if you work on many projects.  
+Now you need to add the bin folders path to the systems path. That is because you will use the Boost and OpenCV library in the form of _“Dynamic-link libraries”_ (also known as DLL). Inside these are stored all the algorithms and information the libraries contains. The operating system will load them only on demand, during runtime. However, to do this he needs to know where they are. The systems PATH contains a list of folders where DLL's can be found. Add the libraries path to this and the OS will know where to look if he ever needs the Boost and OpenCV binaries. Otherwise, you will need to copy the used DLL's right beside the applications executable file (exe) for the OS to find it, which is highly unpleasant if you work on many projects.  
 
 1. Select Computer from the Start menu;
 2. Choose System Properties from the context menu;
