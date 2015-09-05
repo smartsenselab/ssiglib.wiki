@@ -14,7 +14,7 @@ Also, the Boost libraries can be builded from source code ([Informations](http:/
 
 #### Enviroment Variables
 
-First we set environment variables to make our work easier. This will hold the build directory of our Boost and OpenCV library that will be searched by CMake.  If you do not set the environment variables, you must specify the directories manually.  
+First we have to set environment variables to make our work easier. This will hold the build directory of our Boost and OpenCV library that will be searched by CMake.  If you do not set the environment variables, you must specify the directories manually.  
 Start up a command window (requires admin rights) and enter:
 
 ```
