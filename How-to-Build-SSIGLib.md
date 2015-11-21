@@ -1,4 +1,4 @@
-This page contains instructions on how to build SSF with CMake and your native build system.
+This page contains instructions on how to build SSIGLibwith CMake and your native build system.
 
 ## Operating system support
 
@@ -8,7 +8,7 @@ This page contains instructions on how to build SSF with CMake and your native b
 
 ## Requirements
 
-The following code libraries are required for the compilation and usage of the SSF. Instructions for downloading and setup requirements, according to you operating system, can be found in follows pages: [windows](setup-windows-requirements), [linux](setup-linux-requirements) and [mac](setup-mac-requirements).
+The following code libraries are required for the compilation and usage of the SSIGLib. Instructions for downloading and setup requirements, according to you operating system, can be found in follows pages: [windows](setup-windows-requirements), [linux](setup-linux-requirements) and [mac](setup-mac-requirements).
 
 * CMake 2.8.11 or higher;
 
