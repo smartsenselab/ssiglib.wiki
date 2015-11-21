@@ -11,9 +11,9 @@ The new and redesigned version of SSIGLibis under development. If you are intere
 Any help is welcome :D
 
 * [How to contribute](how-to-contribute)
-* [How to Build SSIGLib](how-to-build-ssf)
+* [How to Build SSIGLib](how-to-build-ssiglib)
 * [Coding Style Guide](coding-style-guide)
-* [How to Build SSIGLibDocumentation](how-to-build-ssf-documentation)
+* [How to Build SSIGLibDocumentation](how-to-build-ssiglib-documentation)
 
 ## More About SSIGLib
 
