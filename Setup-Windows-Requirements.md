@@ -14,12 +14,9 @@ First we have to set environment variables to make our work easier. This will ho
 Start up a command window (requires admin rights) and enter:
 
 ```
-setx -m BOOST_ROOT C:\local\boost_1_58_0  
-setx -m BOOST_INCLUDEDIR %BOOST_ROOT%  
-setx -m BOOST_LIBRARYDIR %BOOST_ROOT%\lib64-msvc-12.0
 setx -m setx -m OPENCV_DIR C:\local\opencv\build\x64\vc12
 ```
-> For this example we are considering that you have extracted Boost and OpenCV to `C:\local\boost_1_58_0` and `C:\local\opencv` local directories, respectively.
+> For this example we are considering that you have extracted and OpenCV to `C:\local\opencv` local directory.
 
 > There is an easy tool for edit environment variables: [Rapid Environment Editor](http://www.rapidee.com/en/about), which claims full support for all major OS versions, including 64-bit.
 
@@ -31,7 +28,7 @@ Now you need to add the bin folders path to the systems path. That is because yo
 2. Choose System Properties from the context menu;
 3. Click Advanced system settings > Advanced tab;
 4. Click on Environment Variables, under System Variables, find PATH, and click on it.
-5. In the Edit windows, modify PATH by adding the location of the class to the value for PATH. In order to add an entry to your path, you need to precede the folder name with a semi-colon. So, you have to add the following to the end of the Variable value field: `;%BOOST_LIBRARYDIR%;%OPENCV_DIR%\bin`;
+5. In the Edit windows, modify PATH by adding the location of the class to the value for PATH. In order to add an entry to your path, you need to precede the folder name with a semi-colon. So, you have to add the following to the end of the Variable value field: `;%OPENCV_DIR%\bin`;
 6. Restart the computer for the changes to take effect.
 
 > Here you can also use the [Rapid Environment Editor](http://www.rapidee.com/en/about).
