@@ -13,11 +13,9 @@ The following code libraries are required for the compilation and usage of the S
 * CMake 2.8.11 or higher;
 
 * A compiler with c++11 support:
-    * **Windows:** MSVC11 (VS 2012), MSVC12 (VS 2013), MSVC14 (VS 2015) - _Not tested_;
+    * **Windows:** MSVC11 (VS 2012), MSVC12 (VS 2013), MSVC14 (VS 2015);
     * **Linux** GCC 4.7 or higher, Clang 3.4 or higher;
     * **Mac** Clang 3.4 or higher;
-
-* Boost libraries 1.47 or higher;
 
 * OpenCV libraries 2.4 or higher;
 
@@ -32,8 +30,8 @@ This section explains how to build SSF on Windows. The basic procedure and requi
 1. In the **Where is the source code** field, specify the directory where you checked out the source code.
 1. In the **Where to build the binaries** field, specify a directory you will want your project files to be generated. To separate source code files from build files, **create a separate build directory**. For example, you can have something like this:
     * `D:\work`: your work root folder;
-    * `D:\work\ssf`: the source code directory, cloned from https://github.com/ssig/ssf.git;
-    * `D:\work\ssf`: the build and binaries directory;
+    * `D:\work\ssiglib`: the source code directory, cloned from https://github.com/ssig/ssiglib.git;
+    * `D:\work\ssiglib`: the build and binaries directory;
 1. Hit Configure: The options table will look similar to the following figure:
 <p align="middle"><img src="http://s16.postimg.org/6t7jwcz05/cmake_ssf.png" width="500"/></p><p align="middle">
 1. Enable and disable desired options. For a guide on options go to the bottom of this page.
@@ -43,7 +41,7 @@ This section explains how to build SSF on Windows. The basic procedure and requi
 
 ## Building on Mac / Linux
 
-This section explains how to build SSF on Linux or MAC. The basic procedure and requirements are similar for all supported operating systems based on UNIX (Linux and MAC), so you can use this as a general guideline.
+This section explains how to build SSIGLIB on Linux or MAC. The basic procedure and requirements are similar for all supported operating systems based on UNIX (Linux and MAC), so you can use this as a general guideline.
 
 > Make sure that the linux dependencies are already installed. Instructions for how to download and setup the linux dependencies, [please visit this page](setup-linux-requirements).
 
@@ -53,7 +51,7 @@ This section explains how to build SSF on Linux or MAC. The basic procedure and 
 4. Clone the repository from you fork (View [this page](how-to-contribute) for more details).
 5. Create a build directory: `mkdir build`
 6. Change to build directory: `cd build`
-7. Run Cake using one of the following commands:
+7. Run Cmake using one of the following commands:
     * `cmake -i ../source` - interactive shell version of cmake
     * `ccmake ../source`- a curses based version of cmake
     * `cmake-gui` - a gui version similar to the windows one
@@ -65,9 +63,9 @@ This section explains how to build SSF on Linux or MAC. The basic procedure and 
 
 This section is a quick guide to some build options offered in cmake.
 
-* **`BUILD_SHARED_LIBS`**: Build SSF as a shared library.
-* **`BUILD_DOCS`**: Build SSF documentation (Please check [this page for more details](how-to-build-ssf-documentation)).
-* **`BUILD_TESTS`**: Build SSF unit tests.
+* **`BUILD_SHARED_LIBS`**: Build SSIGLib as a shared library.
+* **`BUILD_DOCS`**: Build SSIGLib documentation (Please check [this page for more details](how-to-build-ssiglib-documentation)).
+* **`BUILD_TESTS`**: Build SSIGLib unit tests.
 
 ***
 
