@@ -4,7 +4,7 @@
 
 * **Visual Studio:** You can download a free version of Visual Studio Express (For instance, [VS 2013](https://www.visualstudio.com/en-us/products/visual-studio-express-vs.aspx)).
 
-* **OpenCV:** Its built binaries are [available to download](http://opencv.org/downloads.html) (VS 2012 and VS2013). Similar to boost, choose a build you want to download and unpack the self-extracting archive to a local directory. For Instance, `C:/local/opencv`.
+* **OpenCV:** Its built binaries are [available to download](http://opencv.org/downloads.html) (VS 2012 and VS2013, VS2014 with opencv 3.1). Similar to boost, choose a build you want to download and unpack the self-extracting archive to a local directory. For Instance, `C:/local/opencv`.
 
 ## Setup Requirements
 
@@ -14,7 +14,7 @@ First we have to set environment variables to make our work easier. This will ho
 Start up a command window (requires admin rights) and enter:
 
 ```
-setx -m setx -m OPENCV_DIR C:\local\opencv\build\x64\vc12
+setx -m setx -m OPENCV_DIR C:\local\opencv\build\
 ```
 > For this example we are considering that you have extracted and OpenCV to `C:\local\opencv` local directory.
 
@@ -27,8 +27,8 @@ Now you need to add the bin folders path to the systems path. That is because yo
 1. Select Computer from the Start menu;
 2. Choose System Properties from the context menu;
 3. Click Advanced system settings > Advanced tab;
-4. Click on Environment Variables, under System Variables, find PATH, and click on it.
-5. In the Edit windows, modify PATH by adding the location of the class to the value for PATH. In order to add an entry to your path, you need to precede the folder name with a semi-colon. So, you have to add the following to the end of the Variable value field: `;%OPENCV_DIR%\bin`;
+4. Click on Environment Variables, under System Variables, find PATH, and click on it;
+5. In the Edit windows, modify PATH by adding the location of the class to the value for PATH. In order to add an entry to your path, you need to precede the folder name with a semi-colon. So, you have to add the following to the end of the Variable value field: `;%OPENCV_DIR%\bin;%OPENCV_DIR%\x64\vc12\;`;
 6. Restart the computer for the changes to take effect.
 
 > Here you can also use the [Rapid Environment Editor](http://www.rapidee.com/en/about).
