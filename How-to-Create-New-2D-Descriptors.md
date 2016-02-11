@@ -13,6 +13,7 @@ What this line does is that it receives the name of the module you are creating 
 This will create a header file named new_descriptor.hpp under "modules/descriptors/include/", a source file new_descriptor.cpp in "modules/descriptors/src/" and a test source file test_new_descriptor.cpp in "modules/descriptors/test/".
 
 # Editing the files
+## The Interface: Header Files
 ### First
 Run the cmake as instructed in the [how to contribute](how-to-contribute) page. It will include the new files in your project.
 ### Back to Business
@@ -115,7 +116,7 @@ The read and write methods are inherited from Algorithm and should be use to con
 ### Wrap-Up for interfaces
 That's it for the interface, next we will walk in the details of the implementation.
 
-#Implementation: the  cpp file
+##Implementation: the  cpp file
 In the Implementation file we need to give a body to the methods in the header file.
 The initial stub would look like this:
 ```c++
