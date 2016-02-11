@@ -145,5 +145,18 @@ namespace ssig {
 }  // namespace ssig
 
 ```
-### Constructors: The Revenge
 
+You should make sure to call the constructor of the super class as seen in the stub.
+Aside from it, in the constructors that receive another Descriptor as parameters, you should also call the getters and setters of your class to copy the parameters of the passed object to your object, which is, after all, the purpose of the constructor. An example of this can be seen in the following stub for the LBP Descriptor:
+```c++
+  LBP::LBP(const LBP& rhs) : Descriptor2D(rhs) {
+  setKernel(rhs.getKernel());
+}
+```
+It has only the Kernel Parameter, but you should do something of the sort for each of your Descriptor's parameters.
+
+In the beforeProcess method you work in the descriptor image which can be accessed by the mImage member of Descriptor2D. An example of usage of this method is in the computing of integral images in the HOG Descriptor, converting the imageSpace , calculating filters on the image, borders, and so on.
+
+In the extractFeatures method the goal is to compute the features for the patch and store it in the output argument.
+
+#TODO Testing
