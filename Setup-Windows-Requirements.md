@@ -14,11 +14,11 @@ First we have to set environment variables to make our work easier. This will ho
 Start up a command window (requires admin rights) and enter:
 
 ```
-setx -m setx -m OPENCV_DIR C:\local\opencv\build\
+setx -m OPENCV_DIR C:\local\opencv\build\
 ```
-> For this example we are considering that you have extracted and OpenCV to `C:\local\opencv` local directory.
+> For this example we are considering that you have extracted OpenCV to the local directory `C:\local\opencv`.
 
-> There is an easy tool for edit environment variables: [Rapid Environment Editor](http://www.rapidee.com/en/about), which claims full support for all major OS versions, including 64-bit.
+> There is an easy tool for editing environment variables: [Rapid Environment Editor](http://www.rapidee.com/en/about), which claims full support for all major OS versions, including 64-bit.
 
 #### Edit System Path
 
